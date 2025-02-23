@@ -1,3 +1,14 @@
+## Release Flow
+
+- Switch to `main` branch
+- Merge `develop` into `main`
+- Commit `🔖 release: {version}`
+- Switch back to `develop` branch
+- Merge `main` into `develop`
+- Publish [new Release](https://github.com/tomy0000000/k-backend/releases/new)
+- GitHub Action automatically build and release new image
+- Proceed to deploy
+
 ## Start Docker Compose Dev
 
 ```shell
