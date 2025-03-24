@@ -20,7 +20,7 @@ docker compose -f docker-compose.dev.yml up -d
 Dev stack must already be started
 
 ```shell
-docker compose -f docker-compose.dev.yml exec k-backend alembic revision --autogenerate -m "Test"
+docker compose exec api alembic revision --autogenerate -m "Some Description"
 ```
 
 ## Dump database data for backup
